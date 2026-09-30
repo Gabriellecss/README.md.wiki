@@ -1,4 +1,4 @@
-# 👋 Olá, eu sou Gabrielle Cristina de Souza Silva
+# 👋 Olá, eu sou Gabrielle Silva
 
 ### 🚀 Inovação | Tecnologia | Gestão de Projetos
 
